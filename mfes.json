@@ -1,0 +1,6 @@
+{
+  "remotes": {
+    "catalog": { "port": 5001, "major": 1 },
+    "cart": { "port": 5002, "major": 1 }
+  }
+}

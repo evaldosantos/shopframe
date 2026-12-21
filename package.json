@@ -1,0 +1,12 @@
+{
+  "name": "shopframe",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "pnpm -r --filter \"./apps/*\" build",
+    "preview": "pnpm --parallel --filter \"./apps/*\" preview",
+    "test": "pnpm -r --filter \"./apps/*\" --filter \"./packages/*\" test run",
+    "e2e": "LOCAL_MFES=catalog,cart pnpm build && pnpm --filter @shopframe/e2e test"
+  }
+}
