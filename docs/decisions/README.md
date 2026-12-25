@@ -9,3 +9,6 @@ One file per decision, numbered in the order it was made. An accepted record is 
 | [0003](0003-blocks-and-route-modules.md) | Two kinds of MFE surface, blocks and route modules | Accepted |
 | [0004](0004-same-structure-in-every-app.md) | Same structure in every app | Accepted |
 | [0005](0005-local-mfes-from-env.md) | Choose local MFEs in .env and load the rest from staging | Accepted |
+| [0006](0006-contracts-holds-platform-types-only.md) | contracts holds platform types only | Accepted |
+| [0007](0007-events-and-commands.md) | Events belong to the emitter, commands to the executor | Accepted |
+| [0008](0008-no-platform-events-yet.md) | No platform events until a real use case exists | Accepted |
